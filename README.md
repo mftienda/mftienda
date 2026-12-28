@@ -2,6 +2,8 @@
   <img src="manuel-devops.svg" width="100%" alt="Manuel DevOps · Linux · Windows Server · Automatización">
 </p>
 
+<p align="center"><a href="https://mftienda.github.io/Panel-GitHub/"><img src="https://img.shields.io/badge/Acceder_al_portal_de_recursos-Manuel_DevOps-64efcf?style=for-the-badge&amp;labelColor=123750" alt="Acceder al portal de recursos de Manuel DevOps"></a></p>
+
 <h1 align="center">Hola, soy Manuel Domínguez 👋</h1>
 
 <p align="center"><strong>Físico de formación, informático de profesión y docente por vocación.</strong></p>
