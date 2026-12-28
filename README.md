@@ -46,6 +46,8 @@
 | [IA](https://github.com/mftienda/IA) | IA |
 | [Pagina-Web-Github](https://github.com/mftienda/Pagina-Web-Github) | Pagina-Web-Github |
 | [Prometheus-y-Grafana](https://github.com/mftienda/Prometheus-y-Grafana) | Prometheus y Grafana |
+| [VScode](https://github.com/mftienda/VScode) | Sin descripción |
+| [Proxmox-Automatizar-Entorno](https://github.com/mftienda/Proxmox-Automatizar-Entorno) | Sin descripción |
 
 <!-- MATERIALES:FIN -->
 
