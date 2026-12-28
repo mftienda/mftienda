@@ -12,6 +12,8 @@
   <img src="img/Hechicero_Linux_Lucha_Contra_Tux.gif" alt="El hechicero de Linux y Tux en acción" width="390">
 </p>
 
+<p align="center"><em>Gracias a mis alumnos por crear la animación de bienvenida con Tux.</em></p>
+
 <h2 align="center">Últimos cursos impartidos</h2>
 
 <div align="center">
