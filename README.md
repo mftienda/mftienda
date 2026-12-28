@@ -1,25 +1,38 @@
-# Hola, soy Manuel Domínguez 👋
+<p align="center">
+  <img src="manuel-devops.svg" width="100%" alt="Manuel DevOps · Linux · Windows Server · Automatización">
+</p>
 
-**Físico de formación, informático de profesión y docente por vocación.**
+<h1 align="center">Hola, soy Manuel Domínguez 👋</h1>
 
-Administro tanto sistemas Windows como Linux. Todavía me ilusiono dando clases y tengo una profesión que me gusta.
+<p align="center"><strong>Físico de formación, informático de profesión y docente por vocación.</strong></p>
 
-<img src="img/Hechicero_Linux_Lucha_Contra_Tux.gif" alt="El hechicero de Linux y Tux en acción" width="480">
+<p align="center">Administro sistemas Windows y Linux. Me gusta mi profesión y todavía me ilusiona dar clase.</p>
 
-## Últimos cursos impartidos
+<p align="center">
+  <img src="img/Hechicero_Linux_Lucha_Contra_Tux.gif" alt="El hechicero de Linux y Tux en acción" width="390">
+</p>
 
-| Entidad | Curso |
-| --- | --- |
-| CEP de Castilleja (Sevilla) | Introducción a Proxmox |
-| CEP de Castilleja (Sevilla) | Introducción a Kubernetes |
-| OpenWebinars | PowerShell para principiantes |
-| OpenWebinars | PowerShell para administradores |
+<h2 align="center">Últimos cursos impartidos</h2>
 
-[Mi perfil docente en OpenWebinars](https://openwebinars.net/profesores/manuel-dominguez/)
+<div align="center">
+<table>
+<thead><tr><th align="left">Entidad</th><th align="left">Curso</th></tr></thead>
+<tbody>
+<tr><td rowspan="2"><strong>CEP de Castilleja (Sevilla)</strong></td><td>Introducción a Proxmox</td></tr>
+<tr><td>Introducción a Kubernetes</td></tr>
+<tr><td rowspan="2"><strong>OpenWebinars</strong></td><td>PowerShell para principiantes</td></tr>
+<tr><td>PowerShell para administradores</td></tr>
+</tbody>
+</table>
+</div>
 
-<img src="img/image.GIF" alt="Mi perfil docente en OpenWebinars" width="320">
+<p align="center">
+  <a href="https://openwebinars.net/profesores/manuel-dominguez/"><img src="img/image.GIF" alt="Mi perfil docente en OpenWebinars" width="280"><br>Mi perfil docente en OpenWebinars →</a>
+</p>
 
-## Nuevos materiales para el aula
+<h2 align="center">Nuevos materiales para el aula</h2>
+
+<div align="center">
 
 <!-- MATERIALES:INICIO -->
 
@@ -32,14 +45,24 @@ Administro tanto sistemas Windows como Linux. Todavía me ilusiono dando clases 
 
 <!-- MATERIALES:FIN -->
 
-[Ver todos mis repositorios](https://github.com/mftienda?tab=repositories)
+</div>
 
-## Fuera del aula
+<p align="center"><a href="https://github.com/mftienda?tab=repositories">Ver todos mis repositorios →</a></p>
 
-En mi tiempo libre juego al pádel. En esta imagen, Tux, la mascota de Linux, también se anima a entrar en la pista.
+<h2 align="center">Fuera del aula</h2>
 
-<img src="img/padelSaludoTux.jpg" alt="Manuel y Tux se saludan en una pista de pádel" width="320">
-
-Mi serie favorita es **Stranger Things**. Aquí comparto una ilustración de fantasía.
-
-<img src="img/DemoGorgon.png" alt="Ilustración de fantasía" width="320">
+<div align="center">
+<table>
+<thead><tr><th width="290">Pádel</th><th width="290">Stranger Things</th></tr></thead>
+<tbody>
+<tr>
+<td align="center" valign="middle"><img src="img/padelSaludoTux.jpg" alt="Manuel y Tux se saludan en una pista de pádel" width="200"></td>
+<td align="center" valign="middle"><img src="img/DemoGorgon.png" alt="Ilustración de fantasía inspirada en Stranger Things" width="200"></td>
+</tr>
+<tr>
+<td align="center" valign="top">En mi tiempo libre juego al pádel. Aquí me acompaña Tux, la mascota de Linux.</td>
+<td align="center" valign="top">Mi serie favorita es <em>Stranger Things</em>. Comparto una ilustración de fantasía inspirada en ella.</td>
+</tr>
+</tbody>
+</table>
+</div>
