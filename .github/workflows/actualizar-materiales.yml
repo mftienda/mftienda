@@ -2,6 +2,8 @@ name: Actualizar materiales para el aula
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
 
 permissions:
   contents: write
@@ -32,7 +34,7 @@ jobs:
           materiales = [
               repo for pagina in paginas for repo in pagina
               if "material-aula" in repo.get("topics", [])
-          ][:4]
+          ][:6]
 
           if materiales:
               filas = ["| Repositorio | Contenido |", "| --- | --- |"]
