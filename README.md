@@ -43,11 +43,11 @@
 | Repositorio | Contenido |
 | --- | --- |
 | [IA-OpenCode](https://github.com/mftienda/IA-OpenCode) | IA-OpenCode |
-| [Administracion-basica-de-Windows-Server-con-PowerShell](https://github.com/mftienda/Administracion-basica-de-Windows-Server-con-PowerShell) | Sin descripción |
 | [Mi-GitHub-Actions](https://github.com/mftienda/Mi-GitHub-Actions) | Mi GitHub Actions |
 | [IA](https://github.com/mftienda/IA) | IA |
 | [Pagina-Web-Github](https://github.com/mftienda/Pagina-Web-Github) | Pagina-Web-Github |
 | [Prometheus-y-Grafana](https://github.com/mftienda/Prometheus-y-Grafana) | Prometheus y Grafana |
+| [VScode](https://github.com/mftienda/VScode) | Sin descripción |
 
 <!-- MATERIALES:FIN -->
 
